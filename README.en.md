@@ -40,8 +40,9 @@ Prebuilt firmware and flashing instructions are available on the release page. [
 | --- | --- |
 | M5Stack StopWatch | `pio run -e stopwatch -t upload` |
 | CoreS3-based StackChan or M5Stack CoreS3 | `pio run -e cores3 -t upload` |
+| M5Stack Core2 | `pio run -e core2 -t upload` |
 
-Uploading also updates the bootloader and partition table. Back up your current firmware and data and check how to restore them if you want to keep them. To build for both devices, run `pio run`.
+Uploading also updates the bootloader and partition table. Back up your current firmware and data and check how to restore them if you want to keep them. To build for all devices, run `pio run`.
 
 ## Controls
 

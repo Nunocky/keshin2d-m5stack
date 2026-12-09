@@ -40,8 +40,9 @@ https://github.com/user-attachments/assets/13b0787f-9dc1-4b29-9b6e-ac7e75e74d23
 | --- | --- |
 | M5Stack StopWatch | `pio run -e stopwatch -t upload` |
 | CoreS3版スタックチャン、M5Stack CoreS3 | `pio run -e cores3 -t upload` |
+| M5Stack Core2 | `pio run -e core2 -t upload` |
 
-書き込みはブートローダーとパーティション表も更新します。現在のファームウェアやデータを残したい場合は、先にバックアップと復元方法を確認してください。`pio run` では両機種向けのビルドだけを実行できます。
+書き込みはブートローダーとパーティション表も更新します。現在のファームウェアやデータを残したい場合は、先にバックアップと復元方法を確認してください。`pio run` では全機種向けのビルドだけを実行できます。
 
 ## 操作
 
